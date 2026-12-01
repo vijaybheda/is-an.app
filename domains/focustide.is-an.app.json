@@ -1,0 +1,14 @@
+{
+  "$schema": "../schemas/domain.schema.json",
+  "description": "FocusTide — stage-colored Pomodoro timer marketing site",
+  "domain": "is-an.app",
+  "subdomain": "focustide",
+  "owner": {
+    "repo": "https://github.com/vijaybheda/focustide-web",
+    "email": "bhedavijay489@gmail.com"
+  },
+  "record": {
+    "CNAME": "vijaybheda.github.io."
+  },
+  "proxy": true
+}
